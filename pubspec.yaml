@@ -1,0 +1,31 @@
+name: flashcards_ia
+description: App de Flashcards con IA
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.10.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.0
+  sqflite: ^2.3.0
+  path: ^1.8.3
+  path_provider: ^2.1.2
+  animate_do: ^3.3.4
+  fl_chart: ^0.67.0
+  shared_preferences: ^2.2.2
+  google_fonts: ^6.1.0
+  flutter_card_swiper: ^7.0.1
+  lottie: ^3.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
